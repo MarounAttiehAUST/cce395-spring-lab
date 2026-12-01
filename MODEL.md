@@ -22,6 +22,7 @@ Initial conditions: x(0) = 0, x'(0) = 0. Simulate 0 to 20 s.
 | Overshoot | 100·e^(−ζπ/√(1−ζ²)) | 52.7 % (of x_ss) |
 | Peak time | π / (ωn√(1−ζ²)) | 1.603 s |
 | Settling time | last time outside a **2 %** band around x_ss | 9.80 s |
+| Damping for 10 % overshoot | ζ = −ln(OS)/√(π²+ln²(OS)), c = 2ζ√(km) | 2.365 N·s/m |
 
 ## Rules
 - Expected values in tests come from this file, never from the simulation.
